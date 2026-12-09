@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1222" />
+  <title>Vaani AI</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar: chat history -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="logo">வா</span> Vaani AI</div>
+      <button id="newChatBtn" class="btn-primary">+ New chat</button>
+      <div id="chatList" class="chat-list"></div>
+      <button id="clearAllBtn" class="btn-ghost">Delete all chats</button>
+    </aside>
+
+    <!-- Main chat area -->
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" aria-label="Open chat list">☰</button>
+        <div class="title">Vaani AI</div>
+        <div class="controls">
+          <div class="seg" role="group" aria-label="Language">
+            <button type="button" data-lang="en">EN</button>
+            <button type="button" data-lang="ta">தமிழ்</button>
+          </div>
+          <button id="searchToggle" class="chip-toggle" type="button" title="Search the web">🌐 Search</button>
+          <button id="speakToggle" class="chip-toggle" type="button" title="Speak answers aloud">🔊 Voice</button>
+        </div>
+      </header>
+
+      <div id="banner" class="banner hidden"></div>
+
+      <section id="messages" class="messages" aria-live="polite"></section>
+
+      <footer class="composer">
+        <div class="composer-inner">
+          <button id="micBtn" class="mic-btn" type="button" aria-label="Speak">🎤</button>
+          <textarea id="input" rows="1" maxlength="2000" placeholder="Ask me anything…"></textarea>
+          <button id="sendBtn" class="send-btn" type="button" aria-label="Send">➤</button>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
